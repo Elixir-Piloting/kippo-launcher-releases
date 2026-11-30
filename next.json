@@ -1,11 +1,11 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.4.1",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.4.1/Kippo-Portable-x64.zip",
-  "sha256": "712b21088cb69087eef63068ec4c0d85d6e044a45b9d5b5cd7664502b2d663a0",
-  "size": 4278089,
-  "notes": "- Show Free daily time remaining and the UTC reset countdown when a cap is configured.\r\n- Restore the launcher after game exit and refresh game/service status automatically.\r\n- Display bounded customer-facing server errors, including daily allowance limits.\r\n- Improve launch validation and session reliability.",
-  "source_commit": "ea5f327bf4633d70d62733d3c95bddc9cad318cc",
-  "helper_sha256": "26addd5e0f4abfc9feeb4a2f9afbc99ef974d95cee13a05d0e2e8abda0745742",
-  "launcher_sha256": "0f0c6592d807de5339524d0df0adee8abe9ec266328770a09693f2b9de693244"
+  "version": "0.4.3",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.4.3/Kippo-Portable-x64.zip",
+  "sha256": "9ae2142873a14702ccb2b7ae01d6bcf7b2798e975901c948f49be5cfc1e222ac",
+  "size": 4299068,
+  "notes": "- Download and verify the matching resource pack for the smaller Free and Pro DLLs.\r\n- Show short connection errors with support codes for DNS, timeouts, proxy and secure-connection failures.\r\n- Add bounded local support logs and an Open support logs button in Settings > About.\r\n- Replace the stuck account-preparation message after a failed license refresh with a retry instruction.",
+  "source_commit": "7f5a8dcc4b879ea2999f1952fcb8c4c5ff04ea41",
+  "helper_sha256": "371a0accb8e67c4c4349368bba720806a94d784a6b96b2fa8236a9962933ea86",
+  "launcher_sha256": "af3bbe62d80eb16eddc6fbcf5dc54bf24018b0b5d931209a5de363dca1099fc1"
 }
