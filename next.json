@@ -1,11 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.4.3",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.4.3/Kippo-Portable-x64.zip",
-  "sha256": "9ae2142873a14702ccb2b7ae01d6bcf7b2798e975901c948f49be5cfc1e222ac",
-  "size": 4299068,
-  "notes": "- Download and verify the matching resource pack for the smaller Free and Pro DLLs.\r\n- Show short connection errors with support codes for DNS, timeouts, proxy and secure-connection failures.\r\n- Add bounded local support logs and an Open support logs button in Settings > About.\r\n- Replace the stuck account-preparation message after a failed license refresh with a retry instruction.",
-  "source_commit": "7f5a8dcc4b879ea2999f1952fcb8c4c5ff04ea41",
-  "helper_sha256": "371a0accb8e67c4c4349368bba720806a94d784a6b96b2fa8236a9962933ea86",
-  "launcher_sha256": "af3bbe62d80eb16eddc6fbcf5dc54bf24018b0b5d931209a5de363dca1099fc1"
+  "version": "0.5.0",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.0/Kippo-Portable-x64.zip",
+  "sha256": "888b322e53a51e9d54b55f869b9f24a8a210b985614e0f3999e1b16d9ecf351d",
+  "size": 4313358,
+  "notes": "- Signed portable self-updates replace the launcher and helper together, preserve settings, and recover from interrupted installs.\n- Automatically check at startup, download required updates, and offer optional silent downloads.\n- Require account sign-in and select account-owned license IDs without saving raw keys on the device.\n- Add eight JSON-based interface languages, a combined General page and a compact About page.\n- Use shared custom dropdowns, filled settings buttons and accessible notifications.\r\n\r\n- Read independent carousel, What's new, Guides and Notices feeds from the shop admin. Text rotates in pairs, banners slide horizontally, and a validated recent cache handles outages.\r\n- Use the built-in game-session setup on every launch; remove its checkbox and the Dev Shortcuts settings page.\r\n- New 1280 x 720 home screen with edge shading, a Kippo sidebar and one connected news card. Plan and remaining time slide up above Start Game on hover.\r\n- The cog is now a menu button: Settings, Select game path (opens the file picker), Check for updates and Open logs folder.\r\n- Why Start is unavailable is shown under the button instead of floating over the art.\r\n- Fix: the first click on Start Game could fail with \"Launcher is busy\" while a status check was running; it now waits its turn. Double clicks no longer start twice.\r\n- Removed the Dev/Pro tier text from the top-left of the home screen.",
+  "source_commit": "c8398114340cdde4167e0f1e1870ad66f9c1185e",
+  "helper_sha256": "b5347113a4c4214d2abca7c39a4e100ec37a16413e56b32380bf4b776aa2a40c",
+  "launcher_sha256": "b04b503021cac7e02014e3790f3f075a8771af242ac96a86cb5013658599b888",
+  "updater_schema": 1,
+  "channel": "stable",
+  "identity": {
+    "schema": 1,
+    "channel": "stable",
+    "version": "0.5.0",
+    "launcher_sha256": "b04b503021cac7e02014e3790f3f075a8771af242ac96a86cb5013658599b888",
+    "helper_sha256": "b5347113a4c4214d2abca7c39a4e100ec37a16413e56b32380bf4b776aa2a40c",
+    "source_commit": "c8398114340cdde4167e0f1e1870ad66f9c1185e",
+    "signature": "HEzx79r+zoPQ14AMf9pNvYIKVapNBMrJgnoQOFdxK5XLTqc8bUNDsJdEebOFXLHkcXoBuRuO8FY97hQrKKBB47YzJ0T2F/977LJEJoOotUP6sUrB2QTubHxK9WEFeIDaG7iU0/r3+gYJrQnqvHsyK6r4GA7Z7i0ESkcTUDRmcVB/feCTlhb0omthwYNfSVBo5sUs6j15oA2QmuDELlnhr8MHDyhz1ZlJPOCLkC10h+DV+MUMVkZgKAyL8AJZMqdIzMpMWn1uWr9z+gIdUOSspaH+iCGCLexmht4RypCUU6M7BH26Su6Y26kGCm7pHvMn9bOobxMVXrYchImAnop4cx+gqMmbIjdT3hu7PnsKgcf+MFfadGrOQFgyu0AW/vsYDeNPVPLWWVZVkInkEkKLxCfggihVc0ioEYrwE4nshoUTpsi3r0x21r1Y9Q0kBeOBFwRGkGU4x7MsXzz22LjzyxEwDSA5H65/vtDqtUUmzU0T5XVHMjlQYKJ2PdKXTGxw"
+  },
+  "signature": "CQRXuwlb87xGb7rcjwdvPpz05JQrpvyvhZSzf/fbiS/KxrmJKe0P6JOMbDqP1c1Nf1vtHP1NDAnCCyTrc6aSw0rkkKW5XCsKpniXjFvFTnVuE9R3BcWtgaOgeXzazRI948soG3Q/zVO7mUzIPomgO9VxHqQbi5hvMteorODpmBdqCyGkKdBzHyDxCOKFQBLN2nIAQBpUYwQvZiLLzc9KpyJgU8IDsMzgN++qGpgoGPZvT8MqrE3gIWvE9mE7VPKJtIiYZxF0jLNf85nD0+3ZKEuPPS4cwTE9qTf3vlA/hbfdlLk7zuT9fTYMFqh5yrJ9Z/ztIS1V18HQkm4QsnO5YiyczLRnein8jptNovuflO6oetKffo9+4Epl1l7nw3SUMqjVC3t0fTUA6G4iUsXtplVKlFDFC7jzqG2p6WScD4ru11T75imC4B6+5LPRd4TKRMOL/ICmyBC6QxnqWoykcG73jTY/2Hy7A67F6bJiavqqzKTZwwayAo5l4il5s55J"
 }
