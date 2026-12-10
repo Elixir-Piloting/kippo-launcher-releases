@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.1",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.1/Kippo-Portable-x64.zip",
-  "sha256": "a9ac8bb42092592dc87e2647b9d80e3a4c2245e9e0869da40eed84f212a5a56e",
-  "size": 4313240,
-  "notes": "- Signed-in accounts with no license now claim their Free key automatically on launch, no Discord command needed.",
-  "source_commit": "b9ae332139bdec61a66540d0d2d7adef2c27fb6d",
-  "helper_sha256": "6ac4acbe3f76711b0c06eb604f960598d5353dcc98e4cda51e6640de6d90a978",
-  "launcher_sha256": "af63b5f39b62a4ac1c84a693b44be225d64b46e4bdc0d3e9b9a0654a798feadb",
+  "version": "0.5.2",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.2/Kippo-Portable-x64.zip",
+  "sha256": "779a5e65c70d395affb93758eb69f258017f87a6787dbac7488c85ce1e509992",
+  "size": 4313328,
+  "notes": "- Fix 0.5.1: the automatic Free key claim now actually selects itself, instead of requiring a manual pick in Settings afterward.",
+  "source_commit": "42146cbee7c235f7948fcf2040baedf06992dbea",
+  "helper_sha256": "47c59d78336ae5f2ca8fb75b49155af0fa4d4cda7655abde303f7b9523c73cdf",
+  "launcher_sha256": "2d23c9db84d28814dc4c140408b38f9806a73ee894ce4794afa22af1314e3a2f",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.1",
-    "launcher_sha256": "af63b5f39b62a4ac1c84a693b44be225d64b46e4bdc0d3e9b9a0654a798feadb",
-    "helper_sha256": "6ac4acbe3f76711b0c06eb604f960598d5353dcc98e4cda51e6640de6d90a978",
-    "source_commit": "b9ae332139bdec61a66540d0d2d7adef2c27fb6d",
-    "signature": "q924iHE/laDgx0Hosk0dkQ57Od2C8+Z/mZLrZtLMS2nvPVnFMB1/kkxGo+Niz1ZczM6TdCANYwNAkL+20IO4SnG/crO0EZuirbvPjw32x3I6IS2I06tejd7w4nGy4+ObBplTdUJXZ4rboWDoAO+zAQjg/A54Hkpiu7giPpG6eBy7W1vd0tS8aK3oRy744rK1gmT0a7ZO3KCT6TcSpZiC/AzaV1r85uCa5pxpJqeawt63g+fuVqQQ1zxt1koEvzHjAYBvNk8zbzbuJwh5++ICmJLZBx4N3ZdqoVHKXVGxjfVwnAt7BymCpdijqnad0HxOBCWSeGs6wSqkFC7XxYoXHlWC+2NFBZI5OHVoJOIaLVknRn0jgzHHIwJO2d7EjgzuW1rgLpue31sH68z+gd7Am4mN+U7n32lx9TK46QuSVoHwFCQ2yn+LaNkyyBM3cVaUi5XoGw6mqsAxhbB/F9wcTeUb/NolqXvsk6/LDvKSrxIDKFoFVBPCWm+r89Uw1jhJ"
+    "version": "0.5.2",
+    "launcher_sha256": "2d23c9db84d28814dc4c140408b38f9806a73ee894ce4794afa22af1314e3a2f",
+    "helper_sha256": "47c59d78336ae5f2ca8fb75b49155af0fa4d4cda7655abde303f7b9523c73cdf",
+    "source_commit": "42146cbee7c235f7948fcf2040baedf06992dbea",
+    "signature": "RLs0M5IjRw8dTQGv0bCdgODT6KAPfgF61JgX3br87xXELwEVSbNcoYjBqUk65M7BrIcBGPERG4Yrzv+MnARrUT7aR58TUdeHifxhigboalhY0ZiRd3JMbeM/KCxojnq93/2tmCSzxZ8X1Jn4Pl2XhiwALCz2xGz0+gLZjaIGHsblvZ0/YacpFxEKIYBbLOqI0WXRNa2SS8cyZN6Z+9deYfq32jZvc2kEQ9oXHO+1Jeg4O/m4uE6yKNyrqg+fXAXfGkl6Xk4ongh/0tcdhwWbhPTOclOAXZ8+2hgFVuQCXsbdFujx/NaHMHVVBuj4+EJ367Xe5+d2R9Y4Visnx7eO7i1lMcc5LBeUziF5WGUBX02u9FwlvCxVgbeHFKuEvDKIjNRnkhYUndndadlqxNNLzDtk9wOJDhUN+Bq9/CNjay2HLyLIPvrV8v7Y9iYl2F7jnaZX3XbUhZ8eSyjJFuPkaK2wKfmo87dTlKMhzdhX//pBAct9dEzNw2fS4VNgBPSC"
   },
-  "signature": "Q+6H6UhrWrPnyjKAZS8wUWf91xKA87v5u/iJQ1LNFpkLuRoS4MZ6CQ1GTLIANloF4kWz2jGI5Tfxxi+v/rkPaFDTZF58qwQQZqN45UMj0vRwWUCxcqdo9ARGLg0TDpPi7ytUlLPT4Ugd0Fouwy5zhdhIM9aTpIJxhBvHqToINILs2ttVGgdZTFen2Ml5KFkDzFPQHCZIbBgBQ+3cIdpBnCZhDbGYZ7wKXqfxwxmRUR2u3Oxwy0EnqHuvOea9EUr44jz7+N3iU+OljdDCRpzdmg8iTNseMSu034PuWT2jibS7N+2w6pjFm2+8L7b84ESIJm0YkH6GQBXn0ZTOQR9v5iDkS5pjiD0Fsu4ITc+YjFDUrRUdbtSYI+wXjpOj2qdjlQxQWXjqq4Y+PRAydJFUjoFaziYYPEmAhqJk8KibI+JEBH3IjDap0yqc0MQg+l2UvpQp6YoTBMpyCHOD8vknsT1Yec6xmtSbDl2JqJdCegQYuzWNwOeSAHefnDlnRwE1"
+  "signature": "lGBLywHdR1V2bjqt+7nTa1yEz+GKqOIlBfWTY1UOTuwgwDYjIvPWB9BvJ3wFGSDeIOegm3dAX/DmG59YQ+x4VtJiU23PCoLRVU5a3jEnTX0kUJE8NZYp84RR6r4XyTXwC8d0FIstsHmPAIiFZVx85zX0YSPZA7//0LMvj+DlNSmNQ8HN55p9GgRamZL00RBFckqvrOWmDRGgfm16EUsnco7t+6JJDxgPEVOiSrN5NDp4+A2177GYwhg03J7ZGcP/eIRfy+9teXB444xliNicL7SYaDEOZt3AWWlk33eO5EalH9AEG+c0DGdwJaDk8d4XXiuINhtr8Fwz4r7+kZN5pSvFjlUnucQioHxQLBuFox3TFT2d5EVpLdOEvQoMFOwIc/XG3fl85Fka4N4Kc+1DmTBzbOL8p3cgSL462M3kyDzfNOAgqK2anmC5NwCwSkCdTSdo3DbFZQngV2QjWTMiQn8tLNhLrXmklm3TypgfoqWIkabwmgu883RS7ZYAhVUS"
 }
