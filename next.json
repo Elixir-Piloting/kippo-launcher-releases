@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.4",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.4/Kippo-Portable-x64.zip",
-  "sha256": "edaa51a664b9db979c27309679cc7bc53ae3eebd2ed89ecc4c49ddea696baa7c",
-  "size": 6303364,
-  "notes": "- Make Free access account-scoped and automatic for signed-in users. Legacy Free key selections and expired/unbound Free keys no longer block launch, and a new device gets Free access after signing in.\r\n- Fall back to Free when a selected Pro key is expired or revoked while keeping the paid key visible for renewal or upgrade.\r\n- Ship Genshin Impact HoYoPlay background art matched to the selected launcher language (English, Spanish, French, German, Simplified Chinese, Traditional Chinese, Japanese and Korean).\r\n- Required update for the current 7.3 launcher flow.",
-  "source_commit": "871a802124aae2b5613fafad182ffcaade44bda2",
-  "helper_sha256": "37025c143cac947e09bf363dd6ac7d3ef6c1e1d5ee822b827ac7976eaf8be453",
-  "launcher_sha256": "d46312a073a9cb8a815f5dc97f2486350f242885704cee930cbe9795763125fe",
+  "version": "0.5.5",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.5/Kippo-Portable-x64.zip",
+  "sha256": "b1f0591b047892b3309066b8716d4c0093519366732ea74c2583400e45686e70",
+  "size": 6293489,
+  "notes": "- Replace the Kippo K logo with the approved Dash hare across the launcher icon set, sidebar rail, About screen and UI favicon.\r\n- Use the approved lilac Dash artwork for the launcher icon and white Dash artwork on transparent for the sidebar rail and About screen.\r\n- Keep link-less news banners and non-clickable news rows at full opacity; a missing link disables interaction only.",
+  "source_commit": "dfb39b5db6592502dc9780a21a5a091e625f37b8",
+  "helper_sha256": "bf1ad28dfd5d2088b1f1aed3da729f95a633c268c3496996f9cc1af1d2e29109",
+  "launcher_sha256": "bedbf5093e63b4ca21a01762cf1b6c5b58aa899314eee97aa5a2de549ccab7fb",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.4",
-    "launcher_sha256": "d46312a073a9cb8a815f5dc97f2486350f242885704cee930cbe9795763125fe",
-    "helper_sha256": "37025c143cac947e09bf363dd6ac7d3ef6c1e1d5ee822b827ac7976eaf8be453",
-    "source_commit": "871a802124aae2b5613fafad182ffcaade44bda2",
-    "signature": "swQbxPLqbfpoZrvMaxMMgBdaC9KShMuE8j26l/8Ztdp4Edg3d+K/9J/k3/9oP8YZBHdAvBYU4WR+OvjHcA5OGARG02+bbLp/n5EL2war3PNyXwNIrS633ZvE3n/Wu9wMhUMb7amf52yeP0G7E0/LHPqoGD2DSnY/EknGhjroHW2xJKL5iltmjrTXypltbu0oAMqa77hhIzAk+P4cnrEJtwf1hr5pgbohgRvZ7cNik8QK/3ezLkaedC7QwlaDfEkGN1HYi6hoJ5bU8Elp9Oj9gp+w0goE5z1VLxPqFSK33o+JTDOJUpBf111mOaNHTKrDzOMzTyQS8Zi4MfqIj0O09338S9NCohowsXrgJjajoqCQg18k+zUO++OsaiT10ZCX5thEesl2dO10ltjrN/YqY0/krngKLnffX7TDJS68iZV8Gfr9AVR1zyeuDNp+bIKvqy6noGjsYhWjdolHEq5Frp4qUAyrjNWbp0JdiNMHWEwqa2FLPfeZlM//MB/c/tHC"
+    "version": "0.5.5",
+    "launcher_sha256": "bedbf5093e63b4ca21a01762cf1b6c5b58aa899314eee97aa5a2de549ccab7fb",
+    "helper_sha256": "bf1ad28dfd5d2088b1f1aed3da729f95a633c268c3496996f9cc1af1d2e29109",
+    "source_commit": "dfb39b5db6592502dc9780a21a5a091e625f37b8",
+    "signature": "CTJFV+/YwLucATdKxreEjazHT0vB06CX36ysk3CiLI4upn5vVzJ1tw6EusJe8JQrmULP2gR2sHq8qbg1Jjh3ijsyF9MF/aAry6giJHsEmTOocl3o39uczcE6l8CnHHDYwAmr8SrRNjKiSjJI3S6Jp9Asj9MoPFvdQKvoOyXigKpOrR8YVlSlSzcJnFzPVcEV3ACN+rQbVN3g0XSivfthGSNpEJq6gudl2C11T/CuEq+dT92vUvO7a0bfRv7lCGh3187lGTIzgxgOflFxqf4l42l5CYB75vpkzth7Z9alEeA44zbqTTJSMZv61zl1Rj506FqX2LHz1GiXjDiod9pewJWLUCib1rixDNSTBGAivPywfWj5p6rFvR7+7EEVxgw4C0LPz9VGtTy17LowNzZfcxy4g1I8OmoiUdjrai0026s+aFLqtRMfoU7lnVf2DyQkpNgjPD6M+/4Of7XRcrD8bIxaFjnvn176zhH2szDkyYGVsm+9cjEutgRLsX98ZfBO"
   },
-  "signature": "DsF3KI7cCtgCzEukrRCBe/0mV673kO7DyJ40xbsU0pDuE1wPNmpuDi0xB+2oCo0OayTdo/pIdhMStmMa0ki7QoC7Uyd5DQzDbzK/VSw946VREJaUIxDpAHAagg5I+40NlANEPwlMjeCBEOtU3f4fGbWbZH1rDWLcsDEx39jvuB+MD8KfGGKPdiCFo2hEq5EZREBjCxl2CfSvSsq+eUZOBa3ovvOyQPWs1vf3yVU0sU5b4fksN4q4dlYsh5J0n76kuS5oNwQf5/TIP60DzzNtDybPRuXxjEDoUFxYZgWFZ/luxYd2YdhaQB1Kkc4lPWYiiVtfCr8NUOB4NEi7/rrEkQu2O08ruVk3FaZlITNqZfCNL58pXUCfx4UQ8vkSyByvaaUuXgAhJSUSl2/4YiNOtyWEFMHkt2Ff+A1cLmW6gxB7iKbfWDVnPVcf/MyaW+lYtkbeZfjesF8nhAwS6X78CZV8EUrD2O49mYF3PhgA2NccCHxcSnnWjNWNhI1nLJWW"
+  "signature": "O7f7KbRR8mtet9bemxdHsA/qlVXsA3F2upCTO4Oq9ViZZLqrXkJM5e4iBDUt8nkjRQZ1QlAa/M3WCBg4MLtxSCTT8z4W06e4xir3Ckkd63vwVDIS2n17xEANdRg2xdQ848Eyx7bWnKISyH2Q+nxyfkLYMrxa4lZEZ9LLygdBhQoHyEsL+psCA2oVRS/9/jVDKbH/xgj+ZmFetBejdimh1zCHamwSR0ScLd/cm6jxj4Jfp6JLvyspXfQXf8iN4YPL+Zh0rhdqpNnZVqA0KL1wzeZ9ABZYIUZJTr7QbWDaVnVUu6/884Y8a2pKg4YCbkzGVgPtdph7ikjHWn0sdNeRmLy8gKdzelx+SN4iFijnGAodNuedQpWHOKcI+7+AFz8YVsoqH+ZgdtWIc6rA3q+VGHLjSILB79Y1IWfrpKZpddXW7sSLRCBnnTZSBTnpaQ1O/TzH/y1GLXqXodKJMeCM1joutIKu7gwTN8+teg9Z9qr46PdH8VX3IHrzz+kY8BBv"
 }
