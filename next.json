@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.3",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.3/Kippo-Portable-x64.zip",
-  "sha256": "5dcdd43eb32c62451600186ded6fa43196617d8fc909214f48c6a835e67342b3",
-  "size": 4242502,
-  "notes": "- Refresh the launcher background to the current Genshin Impact HoYoPlay key art.",
-  "source_commit": "263a4cea857cee9131ef15f5604378712ac15777",
-  "helper_sha256": "d4e2647ce45bec7e836e62b747a1d81d3e7ef747504486b476b3f1c3d14d195b",
-  "launcher_sha256": "d27d6482b0c4087889d01d23596efaddfa878285357c35142694f76e048e7e3b",
+  "version": "0.5.4",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.4/Kippo-Portable-x64.zip",
+  "sha256": "edaa51a664b9db979c27309679cc7bc53ae3eebd2ed89ecc4c49ddea696baa7c",
+  "size": 6303364,
+  "notes": "- Make Free access account-scoped and automatic for signed-in users. Legacy Free key selections and expired/unbound Free keys no longer block launch, and a new device gets Free access after signing in.\r\n- Fall back to Free when a selected Pro key is expired or revoked while keeping the paid key visible for renewal or upgrade.\r\n- Ship Genshin Impact HoYoPlay background art matched to the selected launcher language (English, Spanish, French, German, Simplified Chinese, Traditional Chinese, Japanese and Korean).\r\n- Required update for the current 7.3 launcher flow.",
+  "source_commit": "871a802124aae2b5613fafad182ffcaade44bda2",
+  "helper_sha256": "37025c143cac947e09bf363dd6ac7d3ef6c1e1d5ee822b827ac7976eaf8be453",
+  "launcher_sha256": "d46312a073a9cb8a815f5dc97f2486350f242885704cee930cbe9795763125fe",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.3",
-    "launcher_sha256": "d27d6482b0c4087889d01d23596efaddfa878285357c35142694f76e048e7e3b",
-    "helper_sha256": "d4e2647ce45bec7e836e62b747a1d81d3e7ef747504486b476b3f1c3d14d195b",
-    "source_commit": "263a4cea857cee9131ef15f5604378712ac15777",
-    "signature": "o6z063lJkz6N5EORTaQ7JtwqHA2JoFjrHlDAzDXBBTBIllwX+QRGL0fsWtfDu2d70fxGBk7tdFHP05Nt2DHXC/0qniyGZYdHHcFyWIw1dGTKNrpeGKgEYT2SVr8JTwbpIllcSX/w4z/k5cExIl21TwSxNgvX8azWY8035oyCjb0466DFylwN1a0EAlZvpNST+y6YsdksI9AyvHMm75r/uq3vGs1aRLGLAjnsOFoOqrOivD1T05XK9MVt48sBImoC3qgSC5BXUZExKQL3AAT4/UYV1iI8OksaCRTSwoSbS4PdySNf36IYWc/9d1Tgu5LiWuVraZ0Ae6VEEqcTA08Bo9WolE6FLssE3v0iajHuc4p9ybRxkJEK56ClxVh/KUESEBYCDi7ty+b886PRLnQ+PxUAyb590s0G+FjTlTW8HiyWtFJgd389LLj67VOi6BvhPXJGD11KcbYhQf08J9j2KedNP1tX7qV0THJ5WsBVSjkUd6VnZtzdFp/zkTywzinD"
+    "version": "0.5.4",
+    "launcher_sha256": "d46312a073a9cb8a815f5dc97f2486350f242885704cee930cbe9795763125fe",
+    "helper_sha256": "37025c143cac947e09bf363dd6ac7d3ef6c1e1d5ee822b827ac7976eaf8be453",
+    "source_commit": "871a802124aae2b5613fafad182ffcaade44bda2",
+    "signature": "swQbxPLqbfpoZrvMaxMMgBdaC9KShMuE8j26l/8Ztdp4Edg3d+K/9J/k3/9oP8YZBHdAvBYU4WR+OvjHcA5OGARG02+bbLp/n5EL2war3PNyXwNIrS633ZvE3n/Wu9wMhUMb7amf52yeP0G7E0/LHPqoGD2DSnY/EknGhjroHW2xJKL5iltmjrTXypltbu0oAMqa77hhIzAk+P4cnrEJtwf1hr5pgbohgRvZ7cNik8QK/3ezLkaedC7QwlaDfEkGN1HYi6hoJ5bU8Elp9Oj9gp+w0goE5z1VLxPqFSK33o+JTDOJUpBf111mOaNHTKrDzOMzTyQS8Zi4MfqIj0O09338S9NCohowsXrgJjajoqCQg18k+zUO++OsaiT10ZCX5thEesl2dO10ltjrN/YqY0/krngKLnffX7TDJS68iZV8Gfr9AVR1zyeuDNp+bIKvqy6noGjsYhWjdolHEq5Frp4qUAyrjNWbp0JdiNMHWEwqa2FLPfeZlM//MB/c/tHC"
   },
-  "signature": "Jccjpr8grSBJcL5NvI62e2ehmGXtNWMY0k79GexGDAsv86E35rsX/76xf3AYzfIJGAKR6KyIkXpB2UIpCaopKiotPsUZ8STSfXfMPEbBYSC8ObEYZgKYlGJrRxBuPV42XB3xAe08cvxYMynoCn4VFcA97DeHK5uXCcvp6c0P0av5YLIRrHi7EX2dbhAstruqWLLGXHxTGndeswgbCXNwiWf1hVGhnhYU0C5I4Nnxbn22w8UFcrJKJ1nKTlYYVXTsfgXUx2k8N/odhTWq0eQhyo5ApyJQoxXseIE4QNW7WFpoZxzE7Wh7i1j59eO7dmVf/lKvr3clGYUEoKLPOuCl7COlJ0VgoTxVKmCgiQ9sr8skj4LC3DdIZcWIhAnIfhwor9uPICkctVyLMLWtgNrPqXs36KvElQCRPxaFMpnE92hVwz/PRefRwOnJBY6J74MpC86IFvpMUa4tyQ0BB2clLiszkwv6JQ+0avDYauQET2iDFVxPH1Oy6VuwgW15XJzx"
+  "signature": "DsF3KI7cCtgCzEukrRCBe/0mV673kO7DyJ40xbsU0pDuE1wPNmpuDi0xB+2oCo0OayTdo/pIdhMStmMa0ki7QoC7Uyd5DQzDbzK/VSw946VREJaUIxDpAHAagg5I+40NlANEPwlMjeCBEOtU3f4fGbWbZH1rDWLcsDEx39jvuB+MD8KfGGKPdiCFo2hEq5EZREBjCxl2CfSvSsq+eUZOBa3ovvOyQPWs1vf3yVU0sU5b4fksN4q4dlYsh5J0n76kuS5oNwQf5/TIP60DzzNtDybPRuXxjEDoUFxYZgWFZ/luxYd2YdhaQB1Kkc4lPWYiiVtfCr8NUOB4NEi7/rrEkQu2O08ruVk3FaZlITNqZfCNL58pXUCfx4UQ8vkSyByvaaUuXgAhJSUSl2/4YiNOtyWEFMHkt2Ff+A1cLmW6gxB7iKbfWDVnPVcf/MyaW+lYtkbeZfjesF8nhAwS6X78CZV8EUrD2O49mYF3PhgA2NccCHxcSnnWjNWNhI1nLJWW"
 }
