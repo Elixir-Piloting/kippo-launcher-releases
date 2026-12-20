@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.6",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.6/Kippo-Portable-x64.zip",
-  "sha256": "c278d0473f1f3de9fb0058b1aa70b5f8235c5be1d5102b25129cc467c72a62e2",
-  "size": 6291879,
-  "notes": "- Fix automatic Free access for signed-in accounts: allow the launcher's free-claim action through the Tauri command allowlist and attach the signed-in account bearer token before the native helper claims the Free key.\r\n- Resolves Free users seeing \"No active key\" / \"Select a key before launching\" after signing in.",
-  "source_commit": "a0f70144e1c6097b00dc4015a58cdc941b0bde2f",
-  "helper_sha256": "88217299dede4687b3f7a3c6bd32cff3f1afe7b37291bced37fbcb22aae6ba81",
-  "launcher_sha256": "03e916c666febb2a8057b66deb1dcdee30bfcf8b94577a8edb1d9c10070513f8",
+  "version": "0.5.7",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.7/Kippo-Portable-x64.zip",
+  "sha256": "656251a68a1d1b329ad506e2664c8dccda43d713baa08b2f9f9e49083f0da7e2",
+  "size": 6411194,
+  "notes": "- Capture real launcher failures instead of only `APP-01`: local support records now keep the exception, raw message, stack, Win32/HTTP detail, server error code and `error_id`, operation ID, launcher/game version, and the active account/key reference. Logs rotate at 1 MB.\r\n- Add About › Error Reports: send the latest diagnostics, copy a redacted report, and toggle automatic uploads of unknown internal failures. Automatic uploads honor `telemetry_block`, redact keys/tokens/URLs/user paths, queue offline, and retry later.\r\n- Add operation correlation IDs across the launcher, native helper and shop API. Server errors now always return an `error_id` and domain code; an unsupported game version returns `RELEASE_NOT_PUBLISHED` with the requested version instead of a generic 404.",
+  "source_commit": "af29b8a21b84d01024736e046d1c17c5fc187633",
+  "helper_sha256": "1bd283299ad17f94d28697e27b557530a1a8003c4661ba0f9b07c4ae8f202d73",
+  "launcher_sha256": "9c0e08104ce4aa99258cc225146d82a3cb351221455233a7c8044185bec8947a",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.6",
-    "launcher_sha256": "03e916c666febb2a8057b66deb1dcdee30bfcf8b94577a8edb1d9c10070513f8",
-    "helper_sha256": "88217299dede4687b3f7a3c6bd32cff3f1afe7b37291bced37fbcb22aae6ba81",
-    "source_commit": "a0f70144e1c6097b00dc4015a58cdc941b0bde2f",
-    "signature": "ti8wJZjmgoJ/D+fx9uzqZTozJ+lnqnVqgS3U+jsbHfhYtNvhFOujcEpkdPDLdyboKJbs64q9q156dDz6HLCub93a4ci+B3bDZQoxysy6gZgGmlBaS8m0GklipuKz2rXpzVbnUY7x6Nwm0SIfEJ606ZCfWzoekv4CtHjm9dXi3iDvKFJHPIXxJD2E8aXV68u5UQcUJVjNn2yrR/AT0/WrlTASZVNFhHjHbtA1I80a/2TW3cBq8cXS1wMRGVN0aYwwnKlBDez1WlteCOQHtnqZK97DgpxhDuGyIbiyTXgPRzlJbv+9dLJkgrFkJaAsyHxtdLvnjniDxi7P0OH/xLyUeQVjxYTCJlFVt3pTyzoLXhT/eDeoVY6s0LeBeRqlFu5XHQ32A6Gai8DUzfIvrPXxwiFwnHGFg+HIxWVeYi7heidRyA23O5fhq+KYEdq1Y0ZmnFbit5lNox5jTTm7iJgv5GqoWAiEr5qMuXyxT8/YREuf5HNtMmrZzt2XzxIQrT/V"
+    "version": "0.5.7",
+    "launcher_sha256": "9c0e08104ce4aa99258cc225146d82a3cb351221455233a7c8044185bec8947a",
+    "helper_sha256": "1bd283299ad17f94d28697e27b557530a1a8003c4661ba0f9b07c4ae8f202d73",
+    "source_commit": "af29b8a21b84d01024736e046d1c17c5fc187633",
+    "signature": "iNhM6fZKM5Z/LSU7UpEq+ivZm5dpa8+RK448XJ/O96MN7XDB0FOuy1b+NZPJDRgtA51YTfVw+r9MkqFs2LtCa1AaFPCVvQAmU1HHiLKAWq/sOx+9d0kIDc+nVi3QHD6AcDbpvrZ38CLV0ypHw2NYguS8+85c/R0tkmdPCx4Sh35GASqB6J4uqeOKQYIk7RzTpcQJyx4Xd7vak7iyav+tLp39AbOlni+YkTrIuJCsFdk4h/KwR3IlDRVMGk0KiUGn0jyjy9KYw5YtS8sbLMcZ89YpSS5eO5ujRTUn3eoELWvOVdBkgfCxAYHkSg7ZTwHHPhAKIqXL1nMx84Z1CeAx2OsEXG/WYEXr0T/iSe1fvnSh/L+eqSqWAmQk7YbcK5XZbQFuLC5+uysRVXFGuUeow9Ogo3kf9nWkj0SCZTGswJSLaRSyk/TdwG6onpwZQvJEZF2fw9CAmUJt5lPCNEuI/jL2OZnLlufHInN+3bTDq1LKxgMSsWwWiUeXXP0n56/p"
   },
-  "signature": "VnpfHxiOPO15Yf/7S+HjEJNBSQeCkYEqT/SnWXzZtEfYusBssqJRacICO43RPXhGY1hszSoEbT8MjnRmpcSHOhECQ33TEll0ztMFS9Atowgebpgn44BDpsDz3WTt+3KJsaGuWG2nOXFpIHtZE4eXEfvKD+2Uq1rO0C1vj1HMCtxzLcjYh/rUnk7hsGo8wzfaY8v1Qf0Y6cLFByHwQzemp7Ah+avao65HvzzZmZKsxkvyiLKzkM28Eo1Z9qAIfkGNHdwyZQbMivmWB9NDlG7C6Cpk8Dg0TUldQEcdd5HpuOtDrgQIL2QovjBwWHN21+7vjhNsfrh4s3L1Du6VbKTiZaGgFJfQcPHaAFNIU1jMaWw1U/aajv3LnwtONUFCmYUxOCNu1uefn9UjSghgfg4PnDnc/kKyZpY73l51cSGk7NsTUVEm4cLg1Oulvui4zYEqEQgw7gGI8nwaILvUbqIO08IbS5Yr4RldFJ+WvNkCoMgeik8SpCNTnBasiLiBoPrM"
+  "signature": "lm+MqmpqIQwlNuls2ejfxLK1Pz3HzrlCajBhBHl21y8GbbLR4t6YcosCUqwV3r7ml9JyhDTOIkMY6fuhUXupXIBgAGDWJbGnCrP81CxmLbmsaDAo8WO7jJGNBlHrRyWaItIYzAOc/gWRe1lFtDJqkHjIikpbkr6pyA0t8jM7xWV5VuC5H5EjfE7iw7nl8lvw6qi7hTTaEfe/lBEhEkSn3tn2HWZWzrkybfs6ELmejY2lrWhXHiPw/rP+Lcxy5Xtex4ce2iq5/FVMBCD+I7KcClUTtnn+N4WOW+mSOYPL1w58d+QlGF67O8ylNDlXMJiynYQjy0x2uKAJTkRyIFCPtuA+SNp1edrNu27mTC52dnz5LOvCZXnHY9fAoCzNgxgFihhR6yD7oH0CU2iudyEfbnuwGDhWtMDciL0fw0ZqAFWRe8CGt+1SqR3xzMUKlsz06Lyra3H5Gm5psx1GgtrVyOgxb6I5UTvFUevn9A0CEhTT5dk9rZbqUeXmgCUdkeQ8"
 }
