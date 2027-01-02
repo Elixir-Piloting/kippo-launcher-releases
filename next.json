@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.8",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.8/Kippo-Portable-x64.zip",
-  "sha256": "fd815aeca4b1aebd0f4e7a19264423931822dc6adfad2af6f5b7415306986713",
-  "size": 19399002,
-  "notes": "- Updated the game start flow. The launcher now guides you through opening Genshin Impact.\n- Improved launcher reliability on systems with restricted settings.\n- This update is required.",
-  "source_commit": "f462031c101c17f3b53fe253ae58e8be06bd6fc8",
-  "helper_sha256": "9ed2a15dce1a92d1bec03bc4c4e0e7cf0a796fef142ad636d18839eceacd4b90",
-  "launcher_sha256": "6ceffc1ab37fb93db354260485bd9efd7836063f70238742ee0e6a16783d70e7",
+  "version": "0.5.9",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.9/Kippo-Portable-x64.zip",
+  "sha256": "741d8691c9af729815e567aa59032235b74c01e2cb281abaab42599428492969",
+  "size": 18129088,
+  "notes": "- Fixed a startup issue in the latest launcher release.\r\n- This update is required.",
+  "source_commit": "bdd19d4978e20635a096eb4fda048d656fbddfce",
+  "helper_sha256": "39d78144ca1a86037a138ff6fd93b62d947ab2cdb8a9a44d93b82d525b452fc6",
+  "launcher_sha256": "525112e33f8c3190f426395df2aecec19bb657af9d6ae732429c236dc11e8507",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.8",
-    "launcher_sha256": "6ceffc1ab37fb93db354260485bd9efd7836063f70238742ee0e6a16783d70e7",
-    "helper_sha256": "9ed2a15dce1a92d1bec03bc4c4e0e7cf0a796fef142ad636d18839eceacd4b90",
-    "source_commit": "f462031c101c17f3b53fe253ae58e8be06bd6fc8",
-    "signature": "RkO+QjuaKjBH4/AL/KgVWDT0ME5BZwN8U067xp2JCOgOx/FVSt+pfIJItCO3/gy6wfCXd2w+J44OC22MRT68Pd3MlAsX/GCTAemjzHyhx4Ldmwm+iK/Fj5FMYgakr7+5tGMgRBA3mrZX1xDsZwgoTKg1pfvKYDdAcKSxGUKc2rJV8qRHhRil734VpN6L3S7VZ0j96ovgaSwPDxc/03ZDwL1Aqd9QipiHiyj24YirS4BL5YGfSVMIJnHq/6JaDjQBttzJeRYk9+ehA+4VCZ6tIiwumquVDfc96+StnzuzywJbqickypKWtUGH41EO1nUMNblIzckP/lJ8xcGOdUXRwETRWjy1l5Ll5TpqqINAj4KWGMV/krCdwOaodeOWe+ZNC0O5TLQk21tRC7wfqv+84yIjgDNtSe7XnXmuq+QQzCTv/m0cqQubNnSI3We0aijFfbiP3TCY6Cb4afCc3u5AOC1tN+GBumOG/bg9JreN7IGie3E70jBmelOJi43vJXEs"
+    "version": "0.5.9",
+    "launcher_sha256": "525112e33f8c3190f426395df2aecec19bb657af9d6ae732429c236dc11e8507",
+    "helper_sha256": "39d78144ca1a86037a138ff6fd93b62d947ab2cdb8a9a44d93b82d525b452fc6",
+    "source_commit": "bdd19d4978e20635a096eb4fda048d656fbddfce",
+    "signature": "gq1RdpKVknXU96T83QZbPrtkeBLey76Rd2r7TeC3rrB/4VbunCjv1Hq39ww441fHV5imUkjrdqOlq3gA+yoMY5eQkcMT8NtVajeH9CfWzZbt/V4jvxSTqQmnO7zBTF3U8cDwyXXei3RaWEX1UknL+qYmfitAhzDRyFU4FfiTC6wQpfunx5UwGx95dRQgdqqkHsgjxTqVV+LJjeCAu1mnHSGFz4jjQnqOCzmFWHvoY60QrDcWadRNrKwOExrijzmayJ1KsBPXlJeLfia2Te+F7e6kOXsOd9A8pkiRXaqiQANVSR/2Z2IqXFatQ+MdfJlFl2B0Q08XeP7g45sRFH9BSbgfg1em/0l9hZEzWaHhlCCZ5yni1EEKnZ/FunFECg/cE4E7/qyMFo39bQjFO00ETNiEwT899wXXdQ3YF0KvxZVcILQjgc2CfnvFOFHQR81cYLY0e+1C/Qno6L0RC/AfegiuNuk6QaSn6iImN40oWVd3uVVvB1YUtI7w3bJ3uy88"
   },
-  "signature": "rXH/b8uZMA9pDfv1qphEO+0s1vIxryRqD0cyDgnORJ2EVE1dUVqQGqohvUE+j9MO9jpnFZZy2wEdvtv5hrWJlHtT0KvYqHUgPrd6mdidO6DTUMg/lm44mqDd4ptZA3Ttvy3Q85Ozf8W0ob5YeWiVQ27g1sM3JB+dY4XnfNf4JH7Q8NT2PbZn1KASr/lz6QYqCd6zNs293PC2a+ipOCcRBOUm81ZrYGYHPE1bVJgO0bFU47gabEuzD1lmtJAZ9yOPgLqeWPKiGG2TXr1y4oTr7a/1g5y0A4AKoflgMfDocnC26t7FbNe/wARCpyqFbFqC2GnPc39kqpHYIlVMeN75g7zVyp8zDb0dfuDt92z5ef7TyDdfv6uh/lKDuLBA+eIi9XBiwvMcukTuMC/5x8N0BZkfC2pW0ogd4cxa/JW28M1/l58FFGkVSOYEouXWmgL6pe2AWuJfjw54pa49Lg9oPXPKvLpU+a87gPTh2creYYkLW6u6lT4lkRUFgpvrvzkt"
+  "signature": "AoRcVezr2BQp/wshbiy2uORVm5KC+Wd2qfy/nzjVHTOKhOC4ZBb2kg8ffC7U7/ingIGOtW7C+ZisBJhpVFcxdixDynXyKSQIG9/j4Aw555C9e2ehyRAF+vDjbTjfqYvLsX9s8H+iY3+kxiTtiur7GYqXyAHLc5jAeDh2y1ABfuhjVBqAHtLhfIT3K5c9u9Vas9tkWiJU/vZchNG3JyvV++rNm9OQJHI5SVr1z7z+pg58CpthvMQnJa9MFOpmd/MUNIZLigF75nxC6/7fyHWiUMyJ6GJKTnXG6XfE4MMwETaUg3Z9h+u0spuAF121QB35Ljczubw3mTJeZ78Ne6H0BXqvupMWX8x9mM1LjzAqBslgADqIVcUWjMoOdk0d2s+2bwwb1fIZM2APszFFxQ/JYlieh0zY9VY2IfZigb9tglY0/Yv8+fbuxqENZleYNmYHtsuXXT1lh8eiRseTg1MZLHZrz7t7e5HiW2fYv8UPERp9kRf30pXt8Dq6WuXop80U"
 }
