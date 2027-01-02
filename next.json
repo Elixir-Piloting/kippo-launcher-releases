@@ -1,23 +1,23 @@
 {
   "format": "tauri-portable-zip-v1",
-  "version": "0.5.7",
-  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.7/Kippo-Portable-x64.zip",
-  "sha256": "656251a68a1d1b329ad506e2664c8dccda43d713baa08b2f9f9e49083f0da7e2",
-  "size": 6411194,
-  "notes": "- Improved error reports so launcher problems are easier to diagnose and fix.\n- Added error reporting controls in About: send the latest report, copy one for support, or turn automatic reporting on or off.\n- Clearer error messages, including a specific message when Kippo has no build for your game version.",
-  "source_commit": "af29b8a21b84d01024736e046d1c17c5fc187633",
-  "helper_sha256": "1bd283299ad17f94d28697e27b557530a1a8003c4661ba0f9b07c4ae8f202d73",
-  "launcher_sha256": "9c0e08104ce4aa99258cc225146d82a3cb351221455233a7c8044185bec8947a",
+  "version": "0.5.8",
+  "url": "https://github.com/Elixir-Piloting/kippo-launcher-releases/releases/download/next-v0.5.8/Kippo-Portable-x64.zip",
+  "sha256": "fd815aeca4b1aebd0f4e7a19264423931822dc6adfad2af6f5b7415306986713",
+  "size": 19399002,
+  "notes": "- Updated the game start flow. The launcher now guides you through opening Genshin Impact.\n- Improved launcher reliability on systems with restricted settings.\n- This update is required.",
+  "source_commit": "f462031c101c17f3b53fe253ae58e8be06bd6fc8",
+  "helper_sha256": "9ed2a15dce1a92d1bec03bc4c4e0e7cf0a796fef142ad636d18839eceacd4b90",
+  "launcher_sha256": "6ceffc1ab37fb93db354260485bd9efd7836063f70238742ee0e6a16783d70e7",
   "updater_schema": 1,
   "channel": "stable",
   "identity": {
     "schema": 1,
     "channel": "stable",
-    "version": "0.5.7",
-    "launcher_sha256": "9c0e08104ce4aa99258cc225146d82a3cb351221455233a7c8044185bec8947a",
-    "helper_sha256": "1bd283299ad17f94d28697e27b557530a1a8003c4661ba0f9b07c4ae8f202d73",
-    "source_commit": "af29b8a21b84d01024736e046d1c17c5fc187633",
-    "signature": "iNhM6fZKM5Z/LSU7UpEq+ivZm5dpa8+RK448XJ/O96MN7XDB0FOuy1b+NZPJDRgtA51YTfVw+r9MkqFs2LtCa1AaFPCVvQAmU1HHiLKAWq/sOx+9d0kIDc+nVi3QHD6AcDbpvrZ38CLV0ypHw2NYguS8+85c/R0tkmdPCx4Sh35GASqB6J4uqeOKQYIk7RzTpcQJyx4Xd7vak7iyav+tLp39AbOlni+YkTrIuJCsFdk4h/KwR3IlDRVMGk0KiUGn0jyjy9KYw5YtS8sbLMcZ89YpSS5eO5ujRTUn3eoELWvOVdBkgfCxAYHkSg7ZTwHHPhAKIqXL1nMx84Z1CeAx2OsEXG/WYEXr0T/iSe1fvnSh/L+eqSqWAmQk7YbcK5XZbQFuLC5+uysRVXFGuUeow9Ogo3kf9nWkj0SCZTGswJSLaRSyk/TdwG6onpwZQvJEZF2fw9CAmUJt5lPCNEuI/jL2OZnLlufHInN+3bTDq1LKxgMSsWwWiUeXXP0n56/p"
+    "version": "0.5.8",
+    "launcher_sha256": "6ceffc1ab37fb93db354260485bd9efd7836063f70238742ee0e6a16783d70e7",
+    "helper_sha256": "9ed2a15dce1a92d1bec03bc4c4e0e7cf0a796fef142ad636d18839eceacd4b90",
+    "source_commit": "f462031c101c17f3b53fe253ae58e8be06bd6fc8",
+    "signature": "RkO+QjuaKjBH4/AL/KgVWDT0ME5BZwN8U067xp2JCOgOx/FVSt+pfIJItCO3/gy6wfCXd2w+J44OC22MRT68Pd3MlAsX/GCTAemjzHyhx4Ldmwm+iK/Fj5FMYgakr7+5tGMgRBA3mrZX1xDsZwgoTKg1pfvKYDdAcKSxGUKc2rJV8qRHhRil734VpN6L3S7VZ0j96ovgaSwPDxc/03ZDwL1Aqd9QipiHiyj24YirS4BL5YGfSVMIJnHq/6JaDjQBttzJeRYk9+ehA+4VCZ6tIiwumquVDfc96+StnzuzywJbqickypKWtUGH41EO1nUMNblIzckP/lJ8xcGOdUXRwETRWjy1l5Ll5TpqqINAj4KWGMV/krCdwOaodeOWe+ZNC0O5TLQk21tRC7wfqv+84yIjgDNtSe7XnXmuq+QQzCTv/m0cqQubNnSI3We0aijFfbiP3TCY6Cb4afCc3u5AOC1tN+GBumOG/bg9JreN7IGie3E70jBmelOJi43vJXEs"
   },
-  "signature": "YzAG6Ac2bKVBDF12VM+hABnSrThQMvbs9CxlagaBSfenz4ExMdeRaC1tkx/Au4HXe1AlG2+AMzRqlAGBTpRxb85dKTYQ4p6QIXLUtVQnPITqjrw+zMwsjlT0WfOohproxnll0FkV96Sv4f4/TatsWYnlGjqL6SHqwgc2SHTXxKedgOm5KATPWgExyFsXmot58qkqZdfBPibC9w3Aq2l8vxOoc4VPWDwWcuZadUmqqdSQ68DQc6h9mjrWDkPeNVvH6z9BqEyYZGLVcx7LaCVX4S2nzQmDfca+hO4BzCkdpi1260qgHOo9oe5acd/cEFqu/jZ+cGshyj/EcigOKo22lMjkdqStQHbcEGicMlZIusjABCz5gofVXlXfxFrWW7y4jyfn2eexM+HqwQ00l+gNV+Uy3yUJok1N5bht0tnhwkxAFR5OkuOaV62XRw/cbW6SyOQGv+XQpME3cVk/4UnkZCbivOnwI/KwK7HbaIj8ym7bhhPqDgdwEzZHRPpl4JCH"
+  "signature": "rXH/b8uZMA9pDfv1qphEO+0s1vIxryRqD0cyDgnORJ2EVE1dUVqQGqohvUE+j9MO9jpnFZZy2wEdvtv5hrWJlHtT0KvYqHUgPrd6mdidO6DTUMg/lm44mqDd4ptZA3Ttvy3Q85Ozf8W0ob5YeWiVQ27g1sM3JB+dY4XnfNf4JH7Q8NT2PbZn1KASr/lz6QYqCd6zNs293PC2a+ipOCcRBOUm81ZrYGYHPE1bVJgO0bFU47gabEuzD1lmtJAZ9yOPgLqeWPKiGG2TXr1y4oTr7a/1g5y0A4AKoflgMfDocnC26t7FbNe/wARCpyqFbFqC2GnPc39kqpHYIlVMeN75g7zVyp8zDb0dfuDt92z5ef7TyDdfv6uh/lKDuLBA+eIi9XBiwvMcukTuMC/5x8N0BZkfC2pW0ogd4cxa/JW28M1/l58FFGkVSOYEouXWmgL6pe2AWuJfjw54pa49Lg9oPXPKvLpU+a87gPTh2creYYkLW6u6lT4lkRUFgpvrvzkt"
 }
